@@ -12,15 +12,13 @@ Integro **IA generativa** en producto (asistentes con la API de Claude y de Open
 
 ## 🛠️ Tecnologías
 
-| | |
-|---|---|
-| **Backend** | PHP 8 · Laravel (6 → 13) · APIs REST · Python · FastAPI · Node.js |
-| **Frontend** | React 19 · Next.js 16 · TypeScript · TanStack Query · Tailwind CSS 4 · shadcn/ui · Livewire · Alpine.js · Vue |
-| **Móvil** | React Native · Expo · EAS Build y OTA · App Store y Google Play |
-| **IA** | API de Claude · API de OpenAI · tool use · prompt caching · agentes · IA de voz · Claude Code · MCP |
-| **Datos** | MySQL · MariaDB · PostgreSQL · Redis · multi-tenant |
-| **DevOps y calidad** | Docker · GitHub Actions · Coolify · Sentry · PHPUnit · Pest · Vitest · Playwright |
-| **Pagos y facturación** | Redsys (MIT) · Bizum · Stripe · SEPA · Holded · Verifactu |
+- **Backend**: PHP 8 · Laravel (6 → 13) · APIs REST · Python · FastAPI · Node.js
+- **Frontend**: React 19 · Next.js 16 · TypeScript · TanStack Query · Tailwind CSS 4 · shadcn/ui · Livewire · Alpine.js · Vue
+- **Móvil**: React Native · Expo · EAS Build y OTA · App Store y Google Play
+- **IA**: API de Claude · API de OpenAI · tool use · prompt caching · agentes · IA de voz · Claude Code · MCP
+- **Datos**: MySQL · MariaDB · PostgreSQL · Redis · multi-tenant
+- **DevOps y calidad**: Docker · GitHub Actions · Coolify · Sentry · PHPUnit · Pest · Vitest · Playwright
+- **Pagos y facturación**: Redsys (MIT) · Bizum · Stripe · SEPA · Holded · Verifactu
 
 ---
 
